@@ -1,0 +1,26 @@
+/* Bootstrap CDN loaded in index.html */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Remove default button styles */
+button {
+  font-family: inherit;
+}
+
+/* Smooth transitions for theme changes */
+*, *::before, *::after {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+/* Override Bootstrap's focus glow to match cyan theme */
+.btn:focus,
+.btn:focus-visible {
+  box-shadow: 0 0 0 3px rgba(0, 229, 255, 0.3) !important;
+}
